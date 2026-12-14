@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:26:10.270Z",
+  "generated_at": "2026-12-14T16:14:02.243Z",
   "items": {
     "problem:9": {
       "kind": "problem",
@@ -37,6 +37,19 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-14T15:26:11.671Z",
       "last_pushed_at": "2026-12-14T15:26:11.671Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-14T16:14:04.348Z",
+      "last_pushed_at": "2026-12-14T16:14:04.348Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
