@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:05:18.272Z",
+  "generated_at": "2026-12-16T18:48:24.593Z",
   "items": {
     "problem:9": {
       "kind": "problem",
@@ -72,6 +72,19 @@
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-12-14T17:05:19.728Z",
       "last_pushed_at": "2026-12-14T17:05:19.728Z"
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-16T18:48:23.033Z",
+      "last_pushed_at": "2026-12-16T18:48:23.033Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
